@@ -1,0 +1,7 @@
+Flask
+agno
+google-genai
+pydantic
+psycopg[binary]
+pgvector
+python-dotenv
